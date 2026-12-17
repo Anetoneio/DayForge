@@ -1,0 +1,25 @@
+# Local-only: planning docs and agent rules (never committed)
+/docs/
+/AGENTS.md
+/.clinerules
+/.cline/
+/.antigravity/
+
+# Personal data (never committed)
+seed/local/
+exports/
+*.xlsx
+dayforge-*.json
+
+# Next.js and build
+node_modules/
+.next/
+out/
+
+# Env and secrets
+.env
+.env*.local
+
+# OS and editor
+.DS_Store
+.vscode/
